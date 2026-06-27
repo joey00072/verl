@@ -127,6 +127,10 @@ answer, 0.1 to incorrect answer and 0 to no answer.
 
 The training script example for FSDP and Megatron-LM backend are stored in examples/ppo_trainer directory.
 
+For the OPD blog systems comparison, ``examples/opd_blog/gsm8k_qwen3_4b``
+contains 30-step Qwen3-4B GSM8K scripts for both standard GRPO/RL and
+single-teacher OPD with a Qwen3-8B teacher.
+
 .. code:: bash
 
    cd ../ppo_trainer
